@@ -20,9 +20,20 @@
     - volumeHistoryData (거래량 히스토리 데이터)
     - tradeAmounts (체결량으로 보인다. 매수, 매도 거래량과 거래수를 update한다)
     - updateTradeStrength (체결강도)
-
 ***
-
 ## checkPrePumpCondition 정밀 분석
-- analyzeTickInterval
+- 사전 체크
+  - 9:00 ~ 9:20 이 기간이 아닐때 추가 체크 
+    - analyzeTickInterval
+      - 최근 10개만 
+      - 30초 이내 체결 간격만 4개 이상 필요
+      - 신호의 유의성 판단 (isSignificant)
+    - analyzeOrderBookChange
+      - 매도호가 소진 속도 계산
+      - 매수호가 쌓이는 속도 계산
+    - analyzeFiveSecondTrades
+      - 5초간 체결량 
+      - 최소 2건
+      - 매수 체결이 전체 체결의 70% 이상이고, 매수금액이 매도금액의 2배 이상
+      - 연속 매수 체결금액이 전체 체결금액의 40% 이상
   
