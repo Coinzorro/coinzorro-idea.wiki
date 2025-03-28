@@ -24,3 +24,9 @@
 
 ## coin-thread.py
 - price, trade_volume의 데이터를 어느 주기로 삭제할수 있는가? 시간대별로 해야 하는지?
+
+## 매수 취소 로그 
+tests/test_upbit_api_order_state_cancel.py order_response: {'uuid': '958460a6-09a3-4023-856c-0d6649a96013', 'side': 'bid', 'ord_type': 'limit', 'price': 1477.5, 'state': 'wait', 'market': 'KRW-USDT', 'created_at': '2025-03-28T14:49:02+09:00', 'volume': 4.0, 'remaining_volume': 4.0, 'reserved_fee': 2.955, 'remaining_fee': 2.955, 'paid_fee': 0.0, 'locked': 5912.955, 'executed_volume': 0.0, 'trades_count': 0}
+get_order_response: {'uuid': '958460a6-09a3-4023-856c-0d6649a96013', 'side': 'bid', 'ord_type': 'limit', 'price': 1477.5, 'state': 'wait', 'market': 'KRW-USDT', 'created_at': '2025-03-28T14:49:02+09:00', 'volume': 4.0, 'remaining_volume': 4.0, 'reserved_fee': 2.955, 'remaining_fee': 2.955, 'paid_fee': 0.0, 'locked': 5912.955, 'executed_volume': 0.0, 'trades_count': 0, 'trades': []}
+cancel_response: {'uuid': '958460a6-09a3-4023-856c-0d6649a96013', 'side': 'bid', 'ord_type': 'limit', 'price': 1477.5, 'state': 'wait', 'market': 'KRW-USDT', 'created_at': '2025-03-28T14:49:02+09:00', 'volume': 4.0, 'remaining_volume': 4.0, 'reserved_fee': 2.955, 'remaining_fee': 2.955, 'paid_fee': 0.0, 'locked': 5912.955, 'executed_volume': 0.0, 'trades_count': 0}
+get_cancel_response: {'uuid': '958460a6-09a3-4023-856c-0d6649a96013', 'side': 'bid', 'ord_type': 'limit', 'price': 1477.5, 'state': 'cancel', 'market': 'KRW-USDT', 'created_at': '2025-03-28T14:49:02+09:00', 'volume': 4.0, 'remaining_volume': 4.0, 'reserved_fee': 2.955, 'remaining_fee': 2.955, 'paid_fee': 0.0, 'locked': 5912.955, 'executed_volume': 0.0, 'trades_count': 0, 'trades': []}
